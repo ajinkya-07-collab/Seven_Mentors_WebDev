@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      function s1(callback) {
+        document.writeln("<br>S1");
+        callback();
+      }
+
+      s1(() => {
+        document.writeln("<br>S2");
+      });
+
+      document.writeln("<br>*********************************");
+
+      function placeOrder(callback) {
+        document.writeln("<br>order placed successfully....!!");
+        callback();
+      }
+
+      function prepareFood(callback) {
+        document.writeln("<br>food is preparing....");
+        callback();
+      }
+
+      function deliverFood() {
+        document.writeln("<br>Deliver order!!!");
+      }
+
+      placeOrder(() => prepareFood(deliverFood));
+
+      //   function placeOrder() {
+      //     document.writeln("<br>order placed successfully....!!");
+      //     prepareFood();
+      //   }
+
+      //   function prepareFood() {
+      //     document.writeln("<br>food is preparing....");
+      //     deliverFood();
+      //   }
+
+      //   function deliverFood() {
+      //     document.writeln("<br>Deliver order!!!");
+      //   }
+      //   placeOrder();
+    </script>
+  </body>
+</html>

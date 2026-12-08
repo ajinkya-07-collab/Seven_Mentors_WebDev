@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1 id="d1"></h1>
+
+    <script>
+      let hed = document.getElementById("d1");
+      let cart = [
+        {
+          id: 1,
+          name: "laptop",
+          quantity: 1,
+          catagory: "electronics",
+          inSatck: true,
+        },
+        {
+          id: 2,
+          name: "mouse",
+          quantity: 1,
+          catagory: "acceseries",
+          inSatck: true,
+        },
+        {
+          id: 3,
+          name: "Headphone",
+          quantity: 2,
+          catagory: "electronics",
+          inSatck: true,
+        },
+      ];
+
+      cart.forEach((product) => {
+        //    document.write("<br>"+ product.name +" : "+product.catagory)
+
+        hed.innerHTML += "<br>" + product.name + " : " + product.catagory;
+      });
+    </script>
+  </body>
+</html>

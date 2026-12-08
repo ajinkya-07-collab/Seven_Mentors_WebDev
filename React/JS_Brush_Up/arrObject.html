@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      let emp1 = {
+        id: 11,
+        name: "meena",
+        salary: 2000,
+      };
+
+      document.write(emp1.id + "  " + emp1.name + " " + emp1.salary + "<br>");
+      document.writeln("**********************<br>");
+
+      let emp = [
+        {
+          id: 101,
+          name: "Ajinkya",
+          salary: 0.0,
+        },
+        {
+          id: 102,
+          name: "Disha",
+          salary: 0.1,
+        },
+        {
+          id: 103,
+          name: "Ravi",
+          salary: 0.3,
+        },
+      ];
+
+      document.writeln(emp[1].id + " | " + emp[1].name + " | " + emp[1].salary + "<br>");
+      document.writeln("**********************<br>");
+      for (e of emp) {
+        document.writeln(e.id + " | " + e.name + " | " + e.salary + "<br>");
+      }
+    </script>
+  </body>
+</html>

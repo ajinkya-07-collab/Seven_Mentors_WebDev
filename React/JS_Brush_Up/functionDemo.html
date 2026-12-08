@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      var show = function (num) {
+        var i = 1,
+          f = 1;
+        while (i <= num) {
+          f *= i;
+          i++;
+        }
+        document.writeln("<br> factorial : " + f);
+      };
+      show(5);
+
+      var ans = () => {
+        return "Arrow Function without Parameter & with return";
+      };
+      document.writeln("<br>" + ans());
+
+      var answer = () => {
+        document.writeln("<br> Arrow without return");
+      };
+      answer();
+
+      var ans = (x, y) => x * y;
+
+      document.writeln("<br>" + ans(3, 4));
+    </script>
+  </body>
+</html>
